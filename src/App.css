@@ -1,0 +1,65 @@
+html,body #root{
+  background-color: #521d5f;  ;
+}
+
+.backgroundWrapper {
+  position: relative;
+  margin-left: 220px; /* samma som sidebar-bredden */
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.backgroundImage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  
+  width: 60%;
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+}
+
+#root h1,
+#root p {
+  text-align: center;
+  color: white;
+  text-shadow:
+    0 0 4px rgba(0, 0, 0, 0.8),
+    2px 2px 6px rgba(0, 0, 0, 0.5),
+    -2px -2px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 900px) {
+  .backgroundWrapper {
+    margin-left: 0; /* Ta bort sidomenyns marginal på små skärmar */
+    padding: 0;
+  }
+  .content {
+    padding: 1rem;
+  }
+  .backgroundImage {
+    width: 90%;
+  }
+}
+
+/* Gör texten mindre på små skärmar */
+@media (max-width: 600px) {
+  #root h1 {
+    font-size: 1.5rem;
+  }
+  #root p {
+    font-size: 1rem;
+  }
+  .backgroundImage {
+    width: 100%;
+  }
+}
+
