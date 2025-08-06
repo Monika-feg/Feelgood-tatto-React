@@ -1,0 +1,7 @@
+.card-row {
+  display: flex;
+  gap: 2rem; /* avstånd mellan korten */
+  justify-content: center; /* centrera korten horisontellt */
+  flex-wrap: wrap; /* radbryt om det blir trångt */
+}
+
